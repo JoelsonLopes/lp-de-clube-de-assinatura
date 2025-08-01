@@ -9,6 +9,7 @@
 Landing page desenvolvida como desafio prático da **Rocketseat** para um clube de assinatura de livros com tema literário/mágico. O projeto foca na criação de uma experiência visual imersiva com animações CSS, responsividade e efeitos interativos.
 
 ### 🎯 Objetivos do Desafio
+
 - ✨ Implementar **CSS Animations** avançadas
 - 📱 Criar design **responsivo** mobile-first
 - 🎭 Aplicar **CSS Transitions** suaves
@@ -23,6 +24,7 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 </div>
 
 ### 🛠️ Recursos Técnicos
+
 - **CSS Custom Properties** para gerenciamento de variáveis
 - **CSS Nesting** para organização hierárquica
 - **Flexbox & Grid** para layouts responsivos
@@ -33,6 +35,7 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 ## 🎨 Design System
 
 ### 🌈 Paleta de Cores
+
 ```css
 :root {
   --pink-light: #c59dd2;
@@ -47,6 +50,7 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 ```
 
 ### 📝 Tipografia
+
 - **Primary**: Raleway (Google Fonts)
 - **Secondary**: Syne (Google Fonts)
 
@@ -58,6 +62,7 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 </div>
 
 ### 📐 Breakpoints
+
 - **Mobile**: até 749px
 - **Tablet**: 750px - 1023px
 - **Desktop**: 1024px+
@@ -65,11 +70,13 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 ## ✨ Funcionalidades
 
 ### 🎭 Animações Implementadas
+
 - **Hero Section**: Fade-in animado no carregamento
 - **Navigation Button**: Transição com clip-path no hover
 - **Background Effects**: Elementos blur com gradientes
 
 ### 🔧 Seções da Página
+
 1. **Hero** - Apresentação principal com CTA
 2. **Surprise** - Benefícios do livro surpresa mensal
 3. **Monthly Kit** - Detalhes do kit mensal
@@ -78,19 +85,21 @@ Landing page desenvolvida como desafio prático da **Rocketseat** para um clube 
 
 ## 🎯 Planos de Assinatura
 
-| Plano | Preço | Benefícios |
-|-------|-------|------------|
-| **Mensal** | R$ 59,90/mês | Kit mensal + Brindes + Comunidade |
-| **Semestral** | R$ 52,90/mês | Mensal + Membro Premium |
-| **Anual** | R$ 48,90/mês | Semestral + Planner Anual |
+| Plano         | Preço        | Benefícios                        |
+| ------------- | ------------ | --------------------------------- |
+| **Mensal**    | R$ 59,90/mês | Kit mensal + Brindes + Comunidade |
+| **Semestral** | R$ 52,90/mês | Mensal + Membro Premium           |
+| **Anual**     | R$ 48,90/mês | Semestral + Planner Anual         |
 
 ## 🚀 Como Executar
 
 ### Pré-requisitos
+
 - Navegador web moderno
 - Servidor local (opcional)
 
 ### 📦 Instalação
+
 ```bash
 # Clone o repositório
 git clone https://github.com/seu-usuario/lp-clube-assinatura.git
@@ -152,13 +161,13 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 👨‍💻 Autor
 
-Desenvolvido com 💜 por **[Seu Nome]**
+Desenvolvido com 💜 por **Joelson Lopes**
 
 <div align="center">
-  <a href="https://linkedin.com/in/seu-perfil">
+  <a href="https://www.linkedin.com/in/joelsonlopes/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://github.com/seu-usuario">
+  <a href="https://github.com/JoelsonLopes">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </div>
